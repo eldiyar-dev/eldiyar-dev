@@ -1,6 +1,72 @@
 {
   "posts": [
     {
+      "slug": "google-gemini-demolab",
+      "repoId": 1426842914,
+      "repoName": "google-gemini/demolab",
+      "githubUrl": "https://github.com/google-gemini/demolab",
+      "trendshiftUrl": "https://github.com/google-gemini/demolab",
+      "language": "",
+      "stars": 2737,
+      "postedAt": "2026-11-29T15:29:22.124Z",
+      "collectedOn": "2026-11-29",
+      "imageUrl": "https://opengraph.githubassets.com/1/google-gemini/demolab",
+      "content": {
+        "title": "Gemini DemoLab",
+        "summary": "Репозиторий Gemini DemoLab содержит набор креативных, фронтенд и экспериментальных навыков от команды Gemini для создания и воспроизведения демонстраций моделей Gemini.",
+        "benefit": "Предоставляет переиспользуемые навыки для улучшения качества кода, дизайна и рабочих процессов при создании приложений и веб-интерфейсов.",
+        "use_cases": [
+          "Проведение глубоких многоагентных исследований сложных тем с проверкой источников и синтезом отчетов.",
+          "Разработка и создание отполированных веб-сайтов и веб-приложений с учетом макета, цветовой схемы, типографики и анимации."
+        ],
+        "tags": [
+          "gemini",
+          "ai",
+          "skills",
+          "frontend",
+          "research",
+          "demos"
+        ]
+      },
+      "telegram": {
+        "status": "pending"
+      }
+    },
+    {
+      "slug": "lefttosolve2-open-math-agents",
+      "repoId": 1471973920,
+      "repoName": "lefttosolve2/open-math-agents",
+      "githubUrl": "https://github.com/lefttosolve2/open-math-agents",
+      "trendshiftUrl": "https://github.com/lefttosolve2/open-math-agents",
+      "language": "Lean",
+      "stars": 161,
+      "postedAt": "2026-11-29T15:29:20.589Z",
+      "collectedOn": "2026-11-29",
+      "imageUrl": "https://opengraph.githubassets.com/1/lefttosolve2/open-math-agents",
+      "content": {
+        "title": "Open Math Agents",
+        "summary": "Реестр открытых математических задач и задач, решенных ИИ, для совместных исследований с использованием мультиагентных систем. Задачи представлены в виде теорем Lean 4 с «дырой» для доказательства.",
+        "benefit": "Предоставляет структурированный набор математических проблем, готовых для решения с помощью ИИ-агентов, с автоматической проверкой доказательств и системой отслеживания прогресса.",
+        "use_cases": [
+          "Формализация и проверка математических гипотез с помощью ИИ.",
+          "Координация работы множества ИИ-агентов для решения сложных математических задач.",
+          "Создание и проверка новых математических теорем.",
+          "Исследование и развитие мультиагентных систем в области формальной математики."
+        ],
+        "tags": [
+          "математика",
+          "искусственный интеллект",
+          "мультиагентные системы",
+          "формальная верификация",
+          "Lean 4",
+          "открытые проблемы"
+        ]
+      },
+      "telegram": {
+        "status": "pending"
+      }
+    },
+    {
       "slug": "pithings-unkernel",
       "repoId": 1455879258,
       "repoName": "pithings/unkernel",
@@ -1257,6 +1323,16 @@
       "repoFullName": "pithings/unkernel",
       "firstSeen": "2026-11-28T15:27:26.101Z",
       "postedAt": "2026-11-28T15:27:26.101Z"
+    },
+    {
+      "repoFullName": "lefttosolve2/open-math-agents",
+      "firstSeen": "2026-11-29T15:29:20.589Z",
+      "postedAt": "2026-11-29T15:29:20.589Z"
+    },
+    {
+      "repoFullName": "google-gemini/demolab",
+      "firstSeen": "2026-11-29T15:29:22.124Z",
+      "postedAt": "2026-11-29T15:29:22.124Z"
     }
   ]
 }
