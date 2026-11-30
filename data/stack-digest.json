@@ -1,6 +1,80 @@
 {
   "posts": [
     {
+      "slug": "readmet3xt-lab-foxhound",
+      "repoId": 1473688332,
+      "repoName": "readmet3xt-lab/foxhound",
+      "githubUrl": "https://github.com/readmet3xt-lab/foxhound",
+      "trendshiftUrl": "https://github.com/readmet3xt-lab/foxhound",
+      "language": "Rust",
+      "stars": 1276,
+      "postedAt": "2026-11-30T19:04:04.991Z",
+      "collectedOn": "2026-11-30",
+      "imageUrl": "https://opengraph.githubassets.com/1/readmet3xt-lab/foxhound",
+      "content": {
+        "title": "foxhound",
+        "summary": "foxhound — это форк проекта VIctory, предназначенный для запуска игр для Xbox Series на Windows. Он оптимизирован для видеокарт NVIDIA RTX, используя DLSS Super Resolution и Frame Generation.",
+        "benefit": "Улучшенная производительность и визуальное качество игр для Xbox Series на ПК с NVIDIA RTX.",
+        "use_cases": [
+          "Запуск игр для Xbox Series на ПК с Windows.",
+          "Использование DLSS Super Resolution для повышения разрешения.",
+          "Применение DLSS Frame Generation для увеличения частоты кадров (требуется RTX 40 или новее).",
+          "Настройка разрешения до 1440p (профиль Series X).",
+          "Снижение задержек и улучшение плавности в сценах с быстрыми переходами."
+        ],
+        "tags": [
+          "compatibility layer",
+          "xbox series",
+          "nvidia rtx",
+          "dlss",
+          "frame generation",
+          "windows"
+        ]
+      },
+      "telegram": {
+        "status": "pending"
+      }
+    },
+    {
+      "slug": "gary23w-f-ck_data_brokers",
+      "repoId": 1473500322,
+      "repoName": "gary23w/f-ck_data_brokers",
+      "githubUrl": "https://github.com/gary23w/f-ck_data_brokers",
+      "trendshiftUrl": "https://github.com/gary23w/f-ck_data_brokers",
+      "language": "Python",
+      "stars": 3167,
+      "postedAt": "2026-11-30T19:04:03.139Z",
+      "collectedOn": "2026-11-30",
+      "imageUrl": "https://opengraph.githubassets.com/1/gary23w/f-ck_data_brokers",
+      "content": {
+        "title": "f*ck_data_brokers.py: Автоматизация запросов на удаление данных",
+        "summary": "Python-скрипт для отправки запросов на отказ от продажи данных и их удаление от брокеров данных. Инструмент помогает пользователям вернуть контроль над своей личной информацией.",
+        "benefit": "Автоматизирует процесс отправки запросов на удаление персональных данных брокерам, экономя время и усилия пользователя.",
+        "use_cases": [
+          "Отправка запросов на удаление данных брокерам в соответствии с законодательством (CCPA, GDPR, LGPD, PIPEDA).",
+          "Автоматизация процесса отказа от продажи персональных данных.",
+          "Управление личной информацией, собранной и проданной брокерами данных.",
+          "Получение уведомлений о действиях брокеров и помощь в составлении ответов.",
+          "Интеграция с AI-ассистентами через MCP для автоматизации запросов."
+        ],
+        "tags": [
+          "privacy",
+          "data-deletion",
+          "opt-out",
+          "data-brokers",
+          "ccpa",
+          "gdpr",
+          "python",
+          "cli",
+          "privacy-tools",
+          "personal-data"
+        ]
+      },
+      "telegram": {
+        "status": "pending"
+      }
+    },
+    {
       "slug": "google-gemini-demolab",
       "repoId": 1426842914,
       "repoName": "google-gemini/demolab",
@@ -1335,6 +1409,16 @@
       "repoFullName": "google-gemini/demolab",
       "firstSeen": "2026-11-29T15:29:22.124Z",
       "postedAt": "2026-11-29T15:29:22.124Z"
+    },
+    {
+      "repoFullName": "gary23w/f-ck_data_brokers",
+      "firstSeen": "2026-11-30T19:04:03.139Z",
+      "postedAt": "2026-11-30T19:04:03.139Z"
+    },
+    {
+      "repoFullName": "readmet3xt-lab/foxhound",
+      "firstSeen": "2026-11-30T19:04:04.991Z",
+      "postedAt": "2026-11-30T19:04:04.991Z"
     }
   ]
 }
