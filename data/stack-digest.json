@@ -33,7 +33,8 @@
         ]
       },
       "telegram": {
-        "status": "sending"
+        "status": "sent",
+        "messageId": 221
       }
     },
     {
