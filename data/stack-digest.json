@@ -1,6 +1,83 @@
 {
   "posts": [
     {
+      "slug": "laravel-rust",
+      "repoId": 1405750733,
+      "repoName": "laravel/rust",
+      "githubUrl": "https://github.com/laravel/rust",
+      "trendshiftUrl": "https://github.com/laravel/rust",
+      "language": "Rust",
+      "stars": 712,
+      "postedAt": "2026-12-02T02:14:15.638Z",
+      "collectedOn": "2026-12-02",
+      "imageUrl": "https://opengraph.githubassets.com/1/laravel/rust",
+      "content": {
+        "title": "Laravel Rust: Полнофункциональный веб-фреймворк на Rust",
+        "summary": "Laravel Rust — это полнофункциональный веб-фреймворк, разработанный для амбициозных приложений. Он предоставляет полный набор инструментов для современной веб-разработки.",
+        "benefit": "Фреймворк обеспечивает продуктивный и полезный опыт разработки, беря на себя основные задачи современной веб-разработки.",
+        "use_cases": [
+          "Создание современных фронтендов с использованием React или Vue через Inertia",
+          "Управление сессиями и кэшированием с различными бэкендами",
+          "Работа с базами данных через выразительный ORM",
+          "Управление миграциями схем баз данных",
+          "Обработка фоновых задач и конкурентных задач",
+          "Реализация надежных рабочих процессов и широковещания событий в реальном времени"
+        ],
+        "tags": [
+          "rust",
+          "web-framework",
+          "full-stack",
+          "laravel",
+          "backend",
+          "frontend"
+        ]
+      },
+      "telegram": {
+        "status": "pending"
+      }
+    },
+    {
+      "slug": "PeakEconomicFetter-Filmora16-Ai-Editor-Plus",
+      "repoId": 1281604522,
+      "repoName": "PeakEconomicFetter/Filmora16-Ai-Editor-Plus",
+      "githubUrl": "https://github.com/PeakEconomicFetter/Filmora16-Ai-Editor-Plus",
+      "trendshiftUrl": "https://github.com/PeakEconomicFetter/Filmora16-Ai-Editor-Plus",
+      "language": "",
+      "stars": 508,
+      "postedAt": "2026-12-02T02:14:14.011Z",
+      "collectedOn": "2026-12-02",
+      "imageUrl": "https://opengraph.githubassets.com/1/PeakEconomicFetter/Filmora16-Ai-Editor-Plus",
+      "content": {
+        "title": "Filmora 16 AI Video Editor Plus",
+        "summary": "Репозиторий предоставляет предварительно активированную локальную сборку Wondershare Filmora 16 AI Video Editor для тестирования и развертывания на Windows x64 Desktop. Размер сборки составляет около 1.5 ГБ.",
+        "benefit": "Позволяет получить доступ к функциям Wondershare Filmora 16 AI Video Editor без необходимости стандартной установки и активации.",
+        "use_cases": [
+          "Тестирование функций Wondershare Filmora 16 AI Video Editor.",
+          "Развертывание программного обеспечения для видеомонтажа на рабочие станции Windows.",
+          "Ознакомление с возможностями AI-инструментов в Filmora."
+        ],
+        "tags": [
+          "filmora-15",
+          "filmora-features",
+          "filmora-latest",
+          "filmora-new",
+          "filmora-setup",
+          "filmora-watermark",
+          "video-editor",
+          "wondershare-15",
+          "wondershare-app",
+          "wondershare-desktop",
+          "wondershare-filmora-15",
+          "wondershare-filmora-desktop",
+          "wondershare-filmora-pc",
+          "wondershare-filmora-windows"
+        ]
+      },
+      "telegram": {
+        "status": "pending"
+      }
+    },
+    {
       "slug": "readmet3xt-lab-foxhound",
       "repoId": 1473688332,
       "repoName": "readmet3xt-lab/foxhound",
@@ -1421,6 +1498,16 @@
       "repoFullName": "readmet3xt-lab/foxhound",
       "firstSeen": "2026-11-30T19:04:04.991Z",
       "postedAt": "2026-11-30T19:04:04.991Z"
+    },
+    {
+      "repoFullName": "PeakEconomicFetter/Filmora16-Ai-Editor-Plus",
+      "firstSeen": "2026-12-02T02:14:14.011Z",
+      "postedAt": "2026-12-02T02:14:14.011Z"
+    },
+    {
+      "repoFullName": "laravel/rust",
+      "firstSeen": "2026-12-02T02:14:15.638Z",
+      "postedAt": "2026-12-02T02:14:15.638Z"
     }
   ]
 }
