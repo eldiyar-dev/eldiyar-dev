@@ -1,6 +1,83 @@
 {
   "posts": [
     {
+      "slug": "dmtrKovalenko-fframes",
+      "repoId": 430744346,
+      "repoName": "dmtrKovalenko/fframes",
+      "githubUrl": "https://github.com/dmtrKovalenko/fframes",
+      "trendshiftUrl": "https://github.com/dmtrKovalenko/fframes",
+      "language": "Rust",
+      "stars": 4247,
+      "postedAt": "2026-12-03T07:07:14.091Z",
+      "collectedOn": "2026-12-03",
+      "imageUrl": "https://raw.githubusercontent.com/dmtrKovalenko/fframes/main/examples/_previews/fframes-intro.jpg",
+      "content": {
+        "title": "fframes: Быстрый фреймворк для рендеринга видео из кода",
+        "summary": "fframes — это высокопроизводительный фреймворк на Rust для программного рендеринга видео. Он позволяет создавать видео с помощью кода, обеспечивая быструю итерацию и скорость рендеринга.",
+        "benefit": "Обеспечивает быструю и эффективную скорость итерации для AI-агентов, удобный предпросмотр в реальном времени и самую высокую в индустрии скорость рендеринга, превосходящую Remotion более чем в 30 раз.",
+        "use_cases": [
+          "Создание видео с помощью AI-агентов",
+          "Разработка motion-графики",
+          "Визуализация данных",
+          "Создание промо-роликов",
+          "Анимация с использованием SVG и 3D",
+          "Визуализация звука",
+          "Создание субтитров и текстовых эффектов"
+        ],
+        "tags": [
+          "rust",
+          "video-rendering",
+          "motion-graphics",
+          "remotion",
+          "agentic-ai",
+          "programmatic-video",
+          "svg"
+        ]
+      },
+      "telegram": {
+        "status": "pending"
+      }
+    },
+    {
+      "slug": "wrong-nebula-forma",
+      "repoId": 1481116531,
+      "repoName": "wrong-nebula/forma",
+      "githubUrl": "https://github.com/wrong-nebula/forma",
+      "trendshiftUrl": "https://github.com/wrong-nebula/forma",
+      "language": "Rust",
+      "stars": 1927,
+      "postedAt": "2026-12-03T07:07:12.066Z",
+      "collectedOn": "2026-12-03",
+      "imageUrl": "https://raw.githubusercontent.com/wrong-nebula/forma/main/assets/readme_hero.png",
+      "content": {
+        "title": "Forma: Движок 3D-моделирования на Rust для ИИ-агентов",
+        "summary": "Forma — это переписанный на чистом Rust движок для 3D-моделирования, оптимизированный для работы с ИИ-агентами. Он предоставляет компактный бинарный файл, CLI, WASM-модуль и MCP-сервер для создания и манипулирования 3D-моделями.",
+        "benefit": "Значительно быстрее и компактнее, чем headless Blender, с улучшенной стабильностью и меньшим потреблением ресурсов, что делает его идеальным для интеграции в рабочие процессы ИИ.",
+        "use_cases": [
+          "Генерация 3D-моделей с помощью ИИ-агентов",
+          "Автоматизированное проектирование и моделирование",
+          "Создание технических чертежей и рендеров без GPU",
+          "Интеграция 3D-моделирования в веб-приложения через WASM",
+          "Быстрая обработка 3D-данных в командной строке"
+        ],
+        "tags": [
+          "rust",
+          "3d",
+          "ai-agents",
+          "cad",
+          "cli",
+          "wasm",
+          "mcp",
+          "gltf",
+          "step",
+          "3mf"
+        ]
+      },
+      "telegram": {
+        "status": "pending"
+      }
+    },
+    {
       "slug": "laravel-rust",
       "repoId": 1405750733,
       "repoName": "laravel/rust",
@@ -1510,6 +1587,16 @@
       "repoFullName": "laravel/rust",
       "firstSeen": "2026-12-02T02:14:15.638Z",
       "postedAt": "2026-12-02T02:14:15.638Z"
+    },
+    {
+      "repoFullName": "wrong-nebula/forma",
+      "firstSeen": "2026-12-03T07:07:12.066Z",
+      "postedAt": "2026-12-03T07:07:12.066Z"
+    },
+    {
+      "repoFullName": "dmtrKovalenko/fframes",
+      "firstSeen": "2026-12-03T07:07:14.091Z",
+      "postedAt": "2026-12-03T07:07:14.091Z"
     }
   ]
 }
