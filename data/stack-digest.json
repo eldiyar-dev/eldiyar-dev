@@ -1,6 +1,75 @@
 {
   "posts": [
     {
+      "slug": "mxhm11cr-WSM",
+      "repoId": 1480450111,
+      "repoName": "mxhm11cr/WSM",
+      "githubUrl": "https://github.com/mxhm11cr/WSM",
+      "trendshiftUrl": "https://github.com/mxhm11cr/WSM",
+      "language": "C++",
+      "stars": 2896,
+      "postedAt": "2026-12-04T14:45:32.701Z",
+      "collectedOn": "2026-12-04",
+      "imageUrl": "https://raw.githubusercontent.com/mxhm11cr/WSM/main/assets/branding/wsm-icon.png",
+      "content": {
+        "title": "WSM (Windows Subsystem for macOS)",
+        "summary": "WSM позволяет запускать приложения macOS на вашем рабочем столе Windows, интегрируя их окна наряду с приложениями Windows. Система управляет виртуализированным окружением macOS в фоновом режиме.",
+        "benefit": "Интегрирует приложения macOS в рабочий процесс Windows, предоставляя отдельные окна, ярлыки и общий доступ к ресурсам.",
+        "use_cases": [
+          "Запуск Safari на рабочем столе Windows",
+          "Использование Mac App Store в среде Windows",
+          "Интеграция macOS-приложений с панелью задач Windows",
+          "Доступ к файлам Windows из приложений macOS"
+        ],
+        "tags": [
+          "macOS",
+          "Windows",
+          "virtualization",
+          "applications",
+          "integration",
+          "C++"
+        ]
+      },
+      "telegram": {
+        "status": "pending"
+      }
+    },
+    {
+      "slug": "luka0x12-Lyra",
+      "repoId": 1481287807,
+      "repoName": "luka0x12/Lyra",
+      "githubUrl": "https://github.com/luka0x12/Lyra",
+      "trendshiftUrl": "https://github.com/luka0x12/Lyra",
+      "language": "Python",
+      "stars": 1173,
+      "postedAt": "2026-12-04T14:45:31.023Z",
+      "collectedOn": "2026-12-04",
+      "imageUrl": "https://opengraph.githubassets.com/1/luka0x12/Lyra",
+      "content": {
+        "title": "Lyra-326M",
+        "summary": "Репозиторий Lyra-326M содержит полную конвейерную обработку для обучения модели Transformer с 326 миллионами параметров, включая предварительное обучение, контролируемое дообучение (SFT) и интерфейс чата. Модель была обучена с нуля на 6.4 миллиардах токенов с использованием одного GPU RTX 3060 Ti.",
+        "benefit": "Предоставляет полный конвейер для обучения и использования модели Transformer, демонстрируя возможность создания мощных моделей на ограниченном оборудовании.",
+        "use_cases": [
+          "Предварительное обучение моделей Transformer с нуля.",
+          "Контролируемое дообучение (SFT) для улучшения ответов модели.",
+          "Создание пользовательских интерфейсов чата для взаимодействия с моделями.",
+          "Изучение процесса создания и отладки конвейеров обучения моделей."
+        ],
+        "tags": [
+          "transformer",
+          "nlp",
+          "deep-learning",
+          "pytorch",
+          "sft",
+          "pretraining",
+          "chatbot"
+        ]
+      },
+      "telegram": {
+        "status": "pending"
+      }
+    },
+    {
       "slug": "dmtrKovalenko-fframes",
       "repoId": 430744346,
       "repoName": "dmtrKovalenko/fframes",
@@ -1599,6 +1668,16 @@
       "repoFullName": "dmtrKovalenko/fframes",
       "firstSeen": "2026-12-03T07:07:14.091Z",
       "postedAt": "2026-12-03T07:07:14.091Z"
+    },
+    {
+      "repoFullName": "luka0x12/Lyra",
+      "firstSeen": "2026-12-04T14:45:31.023Z",
+      "postedAt": "2026-12-04T14:45:31.023Z"
+    },
+    {
+      "repoFullName": "mxhm11cr/WSM",
+      "firstSeen": "2026-12-04T14:45:32.701Z",
+      "postedAt": "2026-12-04T14:45:32.701Z"
     }
   ]
 }
