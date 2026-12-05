@@ -1,6 +1,81 @@
 {
   "posts": [
     {
+      "slug": "RinDig-icm-architect",
+      "repoId": 1304957651,
+      "repoName": "RinDig/icm-architect",
+      "githubUrl": "https://github.com/RinDig/icm-architect",
+      "trendshiftUrl": "https://github.com/RinDig/icm-architect",
+      "language": "Python",
+      "stars": 4711,
+      "postedAt": "2026-12-05T15:33:13.008Z",
+      "collectedOn": "2026-12-05",
+      "imageUrl": "https://opengraph.githubassets.com/1/RinDig/icm-architect",
+      "content": {
+        "title": "icm-architect",
+        "summary": "Этот репозиторий предоставляет навык агента для проектирования и реструктуризации рабочих пространств в формате ICM (Interpretable Context Methodology). Он преобразует процессы, идеи или проблемы в структурированные папки, где иерархия и нумерованные папки определяют контекст и последовательность.",
+        "benefit": "Заменяет код оркестрации структурой, делая рабочие процессы интерпретируемыми и понятными для человека, а также упрощая взаимодействие с агентами.",
+        "use_cases": [
+          "Создание новой структуры рабочего пространства для процесса, идеи или проблемы.",
+          "Реструктуризация существующей папки, репозитория или хранилища в формат ICM.",
+          "Организация файлов в виде каталога, контракта, фабрики, продукта или устаревших данных.",
+          "Создание карт систем и контекста на основе существующих данных.",
+          "Построение рабочих процессов с четкой последовательностью шагов и проверками на каждом этапе."
+        ],
+        "tags": [
+          "agent-skill",
+          "icm",
+          "workspace",
+          "architecture",
+          "python",
+          "process-design",
+          "restructuring",
+          "markdown",
+          "folder-structure"
+        ]
+      },
+      "telegram": {
+        "status": "pending"
+      }
+    },
+    {
+      "slug": "MisaZhu-ewokos",
+      "repoId": 121953972,
+      "repoName": "MisaZhu/ewokos",
+      "githubUrl": "https://github.com/MisaZhu/ewokos",
+      "trendshiftUrl": "https://github.com/MisaZhu/ewokos",
+      "language": "C",
+      "stars": 2910,
+      "postedAt": "2026-12-05T15:33:11.058Z",
+      "collectedOn": "2026-12-05",
+      "imageUrl": "https://opengraph.githubassets.com/1/MisaZhu/ewokos",
+      "content": {
+        "title": "EwokOS: Микроядерная ОС для граничных вычислений и ИИ",
+        "summary": "EwokOS — это легковесная микроядерная операционная система, разработанная для граничных вычислений в эпоху ИИ. Она написана с нуля на C и адаптирована для широкого спектра платформ.",
+        "benefit": "Позволяет запускать одни и те же бинарные файлы приложений на различных целевых устройствах, включая локальное выполнение квантованных LLM-моделей, благодаря унифицированным API и поддержке GPU.",
+        "use_cases": [
+          "Разработка и развертывание ИИ-приложений на граничных устройствах",
+          "Изучение операционных систем и системной интеграции",
+          "Создание встраиваемых систем с возможностью динамического обновления модулей",
+          "Портирование и тестирование на различных аппаратных платформах (QEMU, Raspberry Pi, x86, RISC-V и др.)"
+        ],
+        "tags": [
+          "microkernel",
+          "edge computing",
+          "AI",
+          "embedded systems",
+          "operating system",
+          "C",
+          "RISC-V",
+          "Raspberry Pi",
+          "NVIDIA Jetson"
+        ]
+      },
+      "telegram": {
+        "status": "pending"
+      }
+    },
+    {
       "slug": "mxhm11cr-WSM",
       "repoId": 1480450111,
       "repoName": "mxhm11cr/WSM",
@@ -1680,6 +1755,16 @@
       "repoFullName": "mxhm11cr/WSM",
       "firstSeen": "2026-12-04T14:45:32.701Z",
       "postedAt": "2026-12-04T14:45:32.701Z"
+    },
+    {
+      "repoFullName": "MisaZhu/ewokos",
+      "firstSeen": "2026-12-05T15:33:11.058Z",
+      "postedAt": "2026-12-05T15:33:11.058Z"
+    },
+    {
+      "repoFullName": "RinDig/icm-architect",
+      "firstSeen": "2026-12-05T15:33:13.008Z",
+      "postedAt": "2026-12-05T15:33:13.008Z"
     }
   ]
 }
