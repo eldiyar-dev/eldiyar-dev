@@ -1,6 +1,76 @@
 {
   "posts": [
     {
+      "slug": "Ray-lea-Argus",
+      "repoId": 1415551131,
+      "repoName": "Ray-lea/Argus",
+      "githubUrl": "https://github.com/Ray-lea/Argus",
+      "trendshiftUrl": "https://github.com/Ray-lea/Argus",
+      "language": "Rust",
+      "stars": 6652,
+      "postedAt": "2026-12-06T15:36:14.587Z",
+      "collectedOn": "2026-12-06",
+      "imageUrl": "https://raw.githubusercontent.com/Ray-lea/Argus/main/docs/images/screenshot-light.png",
+      "content": {
+        "title": "Argus: Современный менеджер задач для Windows",
+        "summary": "Argus — это быстрый, современный и информативный менеджер задач для Windows, разработанный с использованием Rust и GPUI Kit. Он предоставляет детальную информацию о процессах и производительности системы.",
+        "benefit": "Предлагает расширенные возможности мониторинга и управления процессами, включая исторические данные и анализ использования ресурсов, с современным и отзывчивым интерфейсом.",
+        "use_cases": [
+          "Мониторинг использования ЦП, памяти, диска, сети и ГП по каждому ядру.",
+          "Просмотр истории использования ресурсов и выявление наиболее ресурсоемких процессов в выбранные периоды времени.",
+          "Определение процессов, занимающих файлы или папки, и управление ими.",
+          "Управление сетевыми подключениями и портами, включая возможность их разрыва.",
+          "Настройка правил для процессов, таких как установка приоритета или режима эффективности.",
+          "Интеграция с AI-клиентами для запроса информации о состоянии системы (только чтение)."
+        ],
+        "tags": [
+          "rust",
+          "gpui",
+          "task-manager",
+          "process-manager",
+          "system-monitor",
+          "windows",
+          "windows-11"
+        ]
+      },
+      "telegram": {
+        "status": "pending"
+      }
+    },
+    {
+      "slug": "gamingwithhomie-larp",
+      "repoId": 1484590534,
+      "repoName": "gamingwithhomie/larp",
+      "githubUrl": "https://github.com/gamingwithhomie/larp",
+      "trendshiftUrl": "https://github.com/gamingwithhomie/larp",
+      "language": "HLSL",
+      "stars": 4387,
+      "postedAt": "2026-12-06T15:36:12.486Z",
+      "collectedOn": "2026-12-06",
+      "imageUrl": "https://opengraph.githubassets.com/1/gamingwithhomie/larp",
+      "content": {
+        "title": "larp (Community Enhanced Fork)",
+        "summary": "larp (CNF Build) — это модифицированный слой совместимости, позволяющий запускать игры для Xbox Series нативно на Windows. Он основан на проекте VIctory и работает с файлами, предоставленными пользователем.",
+        "benefit": "Позволяет запускать игры для Xbox Series нативно на Windows, используя предоставленные пользователем файлы игры.",
+        "use_cases": [
+          "Запуск игр для Xbox Series на ПК с Windows.",
+          "Использование пользовательских файлов игры для запуска на совместимом слое.",
+          "Модификация и настройка игрового процесса через предоставленные инструменты и документацию."
+        ],
+        "tags": [
+          "xbox-series",
+          "windows",
+          "compatibility-layer",
+          "gaming",
+          "hlsl",
+          "d3d12"
+        ]
+      },
+      "telegram": {
+        "status": "pending"
+      }
+    },
+    {
       "slug": "RinDig-icm-architect",
       "repoId": 1304957651,
       "repoName": "RinDig/icm-architect",
@@ -1765,6 +1835,16 @@
       "repoFullName": "RinDig/icm-architect",
       "firstSeen": "2026-12-05T15:33:13.008Z",
       "postedAt": "2026-12-05T15:33:13.008Z"
+    },
+    {
+      "repoFullName": "gamingwithhomie/larp",
+      "firstSeen": "2026-12-06T15:36:12.486Z",
+      "postedAt": "2026-12-06T15:36:12.486Z"
+    },
+    {
+      "repoFullName": "Ray-lea/Argus",
+      "firstSeen": "2026-12-06T15:36:14.587Z",
+      "postedAt": "2026-12-06T15:36:14.587Z"
     }
   ]
 }
