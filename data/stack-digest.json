@@ -1,6 +1,79 @@
 {
   "posts": [
     {
+      "slug": "Niko1221-Strata",
+      "repoId": 1385946301,
+      "repoName": "Niko1221/Strata",
+      "githubUrl": "https://github.com/Niko1221/Strata",
+      "trendshiftUrl": "https://github.com/Niko1221/Strata",
+      "language": "C++",
+      "stars": 55923,
+      "postedAt": "2026-12-07T19:09:03.492Z",
+      "collectedOn": "2026-12-07",
+      "imageUrl": "https://raw.githubusercontent.com/Niko1221/Strata/main/docs/media/models/thinking-machines.png",
+      "content": {
+        "title": "Strata",
+        "summary": "Strata — это движок для запуска больших моделей ИИ на любом потребительском оборудовании, с простой установкой в один клик для Windows, Linux и Mac. Он поддерживает аппаратное обеспечение Intel, AMD, Nvidia и Apple.",
+        "benefit": "Позволяет запускать мощные модели ИИ локально на вашем компьютере, обеспечивая конфиденциальность и контроль над данными.",
+        "use_cases": [
+          "Локальный чат с моделями ИИ",
+          "Помощь в написании кода с использованием ИИ",
+          "Работа с изображениями с помощью ИИ",
+          "Интеграция ИИ-моделей с существующими инструментами разработки через совместимые API"
+        ],
+        "tags": [
+          "AI",
+          "LLM",
+          "Machine Learning",
+          "Inference Engine",
+          "Open Source",
+          "C++",
+          "Windows",
+          "Linux",
+          "Mac"
+        ]
+      },
+      "telegram": {
+        "status": "pending"
+      }
+    },
+    {
+      "slug": "microsoft-FreeHand",
+      "repoId": 1461163610,
+      "repoName": "microsoft/FreeHand",
+      "githubUrl": "https://github.com/microsoft/FreeHand",
+      "trendshiftUrl": "https://github.com/microsoft/FreeHand",
+      "language": "Python",
+      "stars": 5453,
+      "postedAt": "2026-12-07T19:09:01.149Z",
+      "collectedOn": "2026-12-07",
+      "imageUrl": "https://raw.githubusercontent.com/microsoft/FreeHand/main/docs/assets/readme-header-benchmarks.png",
+      "content": {
+        "title": "Freehand: Агентный фреймворк с полным контролем модели",
+        "summary": "Freehand — это агентный фреймворк, который предоставляет модели полный контроль над принятием решений, контекстом и выполнением задач. Он оптимизирован для работы с передовыми моделями, предлагая более высокую производительность, низкую стоимость и скорость по сравнению с традиционными подходами.",
+        "benefit": "Позволяет передовым моделям работать эффективнее, дешевле и быстрее, предоставляя им свободу принятия решений и управления собственным контекстом.",
+        "use_cases": [
+          "Автоматизация задач программирования с использованием ИИ",
+          "Разработка и тестирование кода",
+          "Управление контекстом и ресурсами для LLM-агентов",
+          "Создание интерактивных CLI-инструментов на основе ИИ"
+        ],
+        "tags": [
+          "agent-harness",
+          "agentopt",
+          "ai-agents",
+          "cli",
+          "coding-agent",
+          "llm-agents",
+          "terminal-agent",
+          "python"
+        ]
+      },
+      "telegram": {
+        "status": "pending"
+      }
+    },
+    {
       "slug": "Ray-lea-Argus",
       "repoId": 1415551131,
       "repoName": "Ray-lea/Argus",
@@ -1845,6 +1918,16 @@
       "repoFullName": "Ray-lea/Argus",
       "firstSeen": "2026-12-06T15:36:14.587Z",
       "postedAt": "2026-12-06T15:36:14.587Z"
+    },
+    {
+      "repoFullName": "microsoft/FreeHand",
+      "firstSeen": "2026-12-07T19:09:01.149Z",
+      "postedAt": "2026-12-07T19:09:01.149Z"
+    },
+    {
+      "repoFullName": "Niko1221/Strata",
+      "firstSeen": "2026-12-07T19:09:03.492Z",
+      "postedAt": "2026-12-07T19:09:03.492Z"
     }
   ]
 }
