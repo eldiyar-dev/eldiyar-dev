@@ -1,6 +1,76 @@
 {
   "posts": [
     {
+      "slug": "usemoss-moss",
+      "repoId": 1069927724,
+      "repoName": "usemoss/moss",
+      "githubUrl": "https://github.com/usemoss/moss",
+      "trendshiftUrl": "https://github.com/usemoss/moss",
+      "language": "Python",
+      "stars": 2388,
+      "postedAt": "2026-12-08T18:14:38.848Z",
+      "collectedOn": "2026-12-08",
+      "imageUrl": "https://opengraph.githubassets.com/1/usemoss/moss",
+      "content": {
+        "title": "Moss Inference",
+        "summary": "Moss Inference предоставляет LLM-инференс с низкой задержкой и встроенным поиском для агентов, работающих в реальном времени и длительных агентов. Он предлагает API, совместимый с OpenAI, и поддерживает Python и TypeScript.",
+        "benefit": "Обеспечивает низкую задержку LLM-инференса со встроенным поиском, что идеально подходит для приложений, требующих быстрого ответа и доступа к данным.",
+        "use_cases": [
+          "Создание голосовых агентов",
+          "Разработка веб-агентов",
+          "Построение долгосрочных агентов",
+          "Интеграция с существующими клиентами OpenAI",
+          "Приложения, требующие поиска по собственным данным"
+        ],
+        "tags": [
+          "ai-agents",
+          "ai-infra",
+          "inference",
+          "llm",
+          "openai-compatible",
+          "real-time",
+          "voice-ai"
+        ]
+      },
+      "telegram": {
+        "status": "pending"
+      }
+    },
+    {
+      "slug": "hindsightai-hindsight",
+      "repoId": 1086419061,
+      "repoName": "hindsightai/hindsight",
+      "githubUrl": "https://github.com/hindsightai/hindsight",
+      "trendshiftUrl": "https://github.com/hindsightai/hindsight",
+      "language": "Python",
+      "stars": 66816,
+      "postedAt": "2026-12-08T18:14:36.885Z",
+      "collectedOn": "2026-12-08",
+      "imageUrl": "https://raw.githubusercontent.com/hindsightai/hindsight/main/hindsight-docs/static/img/hindsight-github-banner.png",
+      "content": {
+        "title": "Hindsight: Agent Memory That Learns",
+        "summary": "Hindsight — это система памяти для агентов ИИ, разработанная для создания более умных агентов, которые обучаются со временем. Она превосходит традиционные методы, такие как RAG, и обеспечивает высокую производительность в задачах долгосрочной памяти.",
+        "benefit": "Позволяет агентам ИИ обучаться и улучшать свою производительность с течением времени, превосходя возможности простого запоминания истории диалогов.",
+        "use_cases": [
+          "Создание более умных ИИ-агентов",
+          "Решение задач долгосрочной памяти",
+          "Улучшение производительности ИИ-систем в разговорных сценариях",
+          "Разработка агентов, которые учатся на основе прошлого опыта"
+        ],
+        "tags": [
+          "agentic-ai",
+          "agents",
+          "ai-memory",
+          "memory",
+          "python",
+          "long-term-memory"
+        ]
+      },
+      "telegram": {
+        "status": "pending"
+      }
+    },
+    {
       "slug": "Niko1221-Strata",
       "repoId": 1385946301,
       "repoName": "Niko1221/Strata",
@@ -1928,6 +1998,16 @@
       "repoFullName": "Niko1221/Strata",
       "firstSeen": "2026-12-07T19:09:03.492Z",
       "postedAt": "2026-12-07T19:09:03.492Z"
+    },
+    {
+      "repoFullName": "hindsightai/hindsight",
+      "firstSeen": "2026-12-08T18:14:36.885Z",
+      "postedAt": "2026-12-08T18:14:36.885Z"
+    },
+    {
+      "repoFullName": "usemoss/moss",
+      "firstSeen": "2026-12-08T18:14:38.848Z",
+      "postedAt": "2026-12-08T18:14:38.848Z"
     }
   ]
 }
