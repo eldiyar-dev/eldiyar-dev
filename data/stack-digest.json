@@ -1,6 +1,75 @@
 {
   "posts": [
     {
+      "slug": "google-anneal",
+      "repoId": 1470611610,
+      "repoName": "google/anneal",
+      "githubUrl": "https://github.com/google/anneal",
+      "trendshiftUrl": "https://github.com/google/anneal",
+      "language": "Lean",
+      "stars": 2559,
+      "postedAt": "2026-12-09T20:48:36.209Z",
+      "collectedOn": "2026-12-09",
+      "imageUrl": "https://opengraph.githubassets.com/1/google/anneal",
+      "content": {
+        "title": "Anneal: Формальная верификация программ на Rust",
+        "summary": "Anneal — это инструмент для формальной верификации программ на Rust, разработанный для расширения гарантий безопасности за пределы безопасного Rust и за пределы только безопасности памяти. Он проверяет соответствие программы ее спецификациям и создает отчет о доказанных, предполагаемых и недоказанных аспектах корректности.",
+        "benefit": "Anneal стремится распространить гарантии безопасности Rust на небезопасный код и другие свойства корректности, проверяя их формально.",
+        "use_cases": [
+          "Проверка безопасности небезопасного Rust-кода.",
+          "Формальное доказательство соответствия программ определенным спецификациям.",
+          "Обнаружение ошибок в программах путем их формальной верификации.",
+          "Создание человекочитаемых отчетов о результатах верификации."
+        ],
+        "tags": [
+          "formal-verification",
+          "lean4",
+          "rust",
+          "verification",
+          "unsafe-rust"
+        ]
+      },
+      "telegram": {
+        "status": "pending"
+      }
+    },
+    {
+      "slug": "RitOnchain-awesome-claude-trading",
+      "repoId": 1488329923,
+      "repoName": "RitOnchain/awesome-claude-trading",
+      "githubUrl": "https://github.com/RitOnchain/awesome-claude-trading",
+      "trendshiftUrl": "https://github.com/RitOnchain/awesome-claude-trading",
+      "language": "Python",
+      "stars": 3329,
+      "postedAt": "2026-12-09T20:48:33.842Z",
+      "collectedOn": "2026-12-09",
+      "imageUrl": "https://raw.githubusercontent.com/RitOnchain/awesome-claude-trading/main/assets/banner-light.png",
+      "content": {
+        "title": "Awesome Claude Trading",
+        "summary": "Курируемый список ресурсов по алгоритмической торговле с использованием Claude. Репозиторий представляет собой бесплатный курс и набор инструментов, который поможет вам перейти от основ к разработке, тестированию и безопасному запуску систематических торговых стратегий.",
+        "benefit": "Позволяет изучать количественную торговлю с нуля, используя Claude в качестве наставника, кодера и менеджера рисков.",
+        "use_cases": [
+          "Изучение основ количественной торговли",
+          "Разработка и тестирование торговых стратегий",
+          "Использование Claude для написания кода и анализа",
+          "Подготовка к собеседованиям в области количественной торговли",
+          "Исследование крипто-трейдинга и ончейн-данных"
+        ],
+        "tags": [
+          "algorithmic-trading",
+          "claude",
+          "quantitative-trading",
+          "python",
+          "backtesting",
+          "trading-strategies",
+          "crypto-trading"
+        ]
+      },
+      "telegram": {
+        "status": "pending"
+      }
+    },
+    {
       "slug": "usemoss-moss",
       "repoId": 1069927724,
       "repoName": "usemoss/moss",
@@ -2008,6 +2077,16 @@
       "repoFullName": "usemoss/moss",
       "firstSeen": "2026-12-08T18:14:38.848Z",
       "postedAt": "2026-12-08T18:14:38.848Z"
+    },
+    {
+      "repoFullName": "RitOnchain/awesome-claude-trading",
+      "firstSeen": "2026-12-09T20:48:33.842Z",
+      "postedAt": "2026-12-09T20:48:33.842Z"
+    },
+    {
+      "repoFullName": "google/anneal",
+      "firstSeen": "2026-12-09T20:48:36.209Z",
+      "postedAt": "2026-12-09T20:48:36.209Z"
     }
   ]
 }
