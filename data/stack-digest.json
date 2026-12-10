@@ -1,6 +1,80 @@
 {
   "posts": [
     {
+      "slug": "ccch1mneyyy-dsh-Go",
+      "repoId": 1432967563,
+      "repoName": "ccch1mneyyy/dsh-Go",
+      "githubUrl": "https://github.com/ccch1mneyyy/dsh-Go",
+      "trendshiftUrl": "https://github.com/ccch1mneyyy/dsh-Go",
+      "language": "Dart",
+      "stars": 44033,
+      "postedAt": "2026-12-10T22:33:01.592Z",
+      "collectedOn": "2026-12-11",
+      "imageUrl": "https://opengraph.githubassets.com/1/ccch1mneyyy/dsh-Go",
+      "content": {
+        "title": "DSH Go: DeepSeek Harness на вашем телефоне",
+        "summary": "DSH Go — это мобильное приложение для Android, которое позволяет запускать DeepSeek Harness непосредственно на вашем устройстве. Оно предоставляет локальную среду для работы с моделями ИИ и возможность удаленного управления компьютером.",
+        "benefit": "Позволяет использовать возможности DeepSeek Harness на мобильном устройстве, включая локальный запуск ИИ-моделей и удаленное управление компьютером без необходимости Root-доступа или установки дополнительных приложений вроде Termux.",
+        "use_cases": [
+          "Запуск среды DSH на Android-устройстве.",
+          "Удаленное управление компьютером с помощью DSH.",
+          "Взаимодействие с ИИ-моделями через удобный чат-интерфейс.",
+          "Использование инструментов и плагинов для ИИ-агентов.",
+          "Управление телефоном с помощью ИИ-движка (при предоставлении соответствующих разрешений)."
+        ],
+        "tags": [
+          "ai-agent",
+          "android",
+          "android-app",
+          "coding-agent",
+          "deepseek",
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin",
+          "dsh-tui",
+          "flutter",
+          "llm"
+        ]
+      },
+      "telegram": {
+        "status": "pending"
+      }
+    },
+    {
+      "slug": "tiann-iDroid",
+      "repoId": 1489890511,
+      "repoName": "tiann/iDroid",
+      "githubUrl": "https://github.com/tiann/iDroid",
+      "trendshiftUrl": "https://github.com/tiann/iDroid",
+      "language": "C++",
+      "stars": 4641,
+      "postedAt": "2026-12-10T22:32:59.156Z",
+      "collectedOn": "2026-12-11",
+      "imageUrl": "https://opengraph.githubassets.com/1/tiann/iDroid",
+      "content": {
+        "title": "iDroid: Запуск iOS на Android",
+        "summary": "iDroid позволяет запускать полноценную, немодифицированную iOS на Android в виде обычного приложения. Проект работает без рут-доступа, прошивки или эмуляции процессора, используя нативную скорость.",
+        "benefit": "Позволяет использовать iOS приложения и интерфейс на Android устройствах без необходимости установки на аппаратное обеспечение или получения root-прав.",
+        "use_cases": [
+          "Тестирование iOS приложений на Android устройствах.",
+          "Изучение и сравнение операционных систем iOS и Android.",
+          "Доступ к специфическим функциям или приложениям iOS без покупки iPhone.",
+          "Запуск старых или несовместимых iOS приложений на современном Android устройстве."
+        ],
+        "tags": [
+          "android",
+          "ios",
+          "virtual-machine",
+          "emulation",
+          "mobile",
+          "cross-platform"
+        ]
+      },
+      "telegram": {
+        "status": "pending"
+      }
+    },
+    {
       "slug": "google-anneal",
       "repoId": 1470611610,
       "repoName": "google/anneal",
@@ -2087,6 +2161,16 @@
       "repoFullName": "google/anneal",
       "firstSeen": "2026-12-09T20:48:36.209Z",
       "postedAt": "2026-12-09T20:48:36.209Z"
+    },
+    {
+      "repoFullName": "tiann/iDroid",
+      "firstSeen": "2026-12-10T22:32:59.156Z",
+      "postedAt": "2026-12-10T22:32:59.156Z"
+    },
+    {
+      "repoFullName": "ccch1mneyyy/dsh-Go",
+      "firstSeen": "2026-12-10T22:33:01.592Z",
+      "postedAt": "2026-12-10T22:33:01.592Z"
     }
   ]
 }
