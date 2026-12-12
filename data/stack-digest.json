@@ -1,6 +1,87 @@
 {
   "posts": [
     {
+      "slug": "mksglu-context-mode",
+      "repoId": 1164477708,
+      "repoName": "mksglu/context-mode",
+      "githubUrl": "https://github.com/mksglu/context-mode",
+      "trendshiftUrl": "https://github.com/mksglu/context-mode",
+      "language": "JavaScript",
+      "stars": 37831,
+      "postedAt": "2026-12-12T22:02:27.872Z",
+      "collectedOn": "2026-12-13",
+      "imageUrl": "https://raw.githubusercontent.com/mksglu/context-mode/main/docs/assets/readme/hero-light.png",
+      "content": {
+        "title": "Context Mode",
+        "summary": "Бесплатный локальный плагин для 11 кодовых агентов, который выводит результаты инструментов за пределы окна контекста агента, сохраняя при этом все данные об использовании на вашем компьютере. Обеспечивает до 99% сокращения объема данных в контексте.",
+        "benefit": "Сокращает объем данных в окне контекста кодового агента, экономя токены и повышая эффективность, при этом сохраняя конфиденциальность данных на локальной машине.",
+        "use_cases": [
+          "Сокращение использования токенов в Claude Code.",
+          "Оптимизация работы с Codex.",
+          "Улучшение контекстного окна для Gemini CLI.",
+          "Управление выводом инструментов для Pi.",
+          "Эффективная работа с OMP.",
+          "Использование с OpenCode.",
+          "Интеграция с Copilot CLI.",
+          "Работа с локальными данными без отправки на сервер."
+        ],
+        "tags": [
+          "context-mode",
+          "claude-code",
+          "codex",
+          "gemini-cli",
+          "copilot-cli",
+          "pi-agent",
+          "local-plugin",
+          "code-agent",
+          "developer-tools",
+          "javascript"
+        ]
+      },
+      "telegram": {
+        "status": "pending"
+      }
+    },
+    {
+      "slug": "gelenmedya-rustyfiles",
+      "repoId": 1449695486,
+      "repoName": "gelenmedya/rustyfiles",
+      "githubUrl": "https://github.com/gelenmedya/rustyfiles",
+      "trendshiftUrl": "https://github.com/gelenmedya/rustyfiles",
+      "language": "Rust",
+      "stars": 7528,
+      "postedAt": "2026-12-12T22:02:25.673Z",
+      "collectedOn": "2026-12-13",
+      "imageUrl": "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/cover.png",
+      "content": {
+        "title": "RustyFiles: Быстрый файловый менеджер для Windows и macOS",
+        "summary": "RustyFiles — это альтернатива Проводнику Windows и Finder macOS, написанная на Rust. Он отличается высокой скоростью работы, никогда не зависает и предлагает такие функции, как вкладки, двойные панели и предпросмотр файлов по нажатию пробела.",
+        "benefit": "Повышает продуктивность благодаря мгновенному отклику, ускоренным операциям с файлами и удобному интерфейсу.",
+        "use_cases": [
+          "Управление большим количеством файлов",
+          "Работа с архивами как с папками",
+          "Быстрый предпросмотр файлов",
+          "Параллельная работа с двумя папками",
+          "Быстрое копирование и удаление файлов"
+        ],
+        "tags": [
+          "file-manager",
+          "windows",
+          "macos",
+          "rust",
+          "productivity",
+          "dual-pane",
+          "tabs",
+          "quick-look",
+          "archive-manager",
+          "desktop-app"
+        ]
+      },
+      "telegram": {
+        "status": "pending"
+      }
+    },
+    {
       "slug": "twobirdsfly-Hentai-Park",
       "repoId": 1413906275,
       "repoName": "twobirdsfly/Hentai-Park",
@@ -2263,6 +2344,16 @@
       "repoFullName": "twobirdsfly/Hentai-Park",
       "firstSeen": "2026-12-11T23:22:09.713Z",
       "postedAt": "2026-12-11T23:22:09.713Z"
+    },
+    {
+      "repoFullName": "gelenmedya/rustyfiles",
+      "firstSeen": "2026-12-12T22:02:25.673Z",
+      "postedAt": "2026-12-12T22:02:25.673Z"
+    },
+    {
+      "repoFullName": "mksglu/context-mode",
+      "firstSeen": "2026-12-12T22:02:27.872Z",
+      "postedAt": "2026-12-12T22:02:27.872Z"
     }
   ]
 }
