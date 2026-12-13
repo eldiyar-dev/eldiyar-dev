@@ -1,6 +1,78 @@
 {
   "posts": [
     {
+      "slug": "rokartur-rscode",
+      "repoId": 1471593203,
+      "repoName": "rokartur/rscode",
+      "githubUrl": "https://github.com/rokartur/rscode",
+      "trendshiftUrl": "https://github.com/rokartur/rscode",
+      "language": "Rust",
+      "stars": 4340,
+      "postedAt": "2026-12-13T21:26:08.012Z",
+      "collectedOn": "2026-12-14",
+      "imageUrl": "https://raw.githubusercontent.com/rokartur/rscode/main/port/assets/icon.png",
+      "content": {
+        "title": "RSCode: Visual Studio Code, переписанный на Rust",
+        "summary": "RSCode — это Visual Studio Code, пересобранный как нативное приложение на языке Rust с использованием фреймворка GPUI. Он сохраняет тот же внешний вид, функциональность и API расширений, что и VS Code, но с улучшенной производительностью и меньшим потреблением памяти.",
+        "benefit": "RSCode предлагает значительно более высокую скорость запуска и работы, а также существенно меньшее потребление памяти по сравнению с оригинальным VS Code, что делает его более эффективным решением для разработки.",
+        "use_cases": [
+          "Разработка программного обеспечения с использованием VS Code API и расширений.",
+          "Работа с большими проектами, требующая высокой производительности редактора.",
+          "Использование редактора кода с минимальным потреблением системных ресурсов.",
+          "Разработка на macOS, Linux и Windows."
+        ],
+        "tags": [
+          "rust",
+          "vscode",
+          "editor",
+          "native",
+          "performance",
+          "gpui"
+        ]
+      },
+      "telegram": {
+        "status": "pending"
+      }
+    },
+    {
+      "slug": "heygen-com-hyperframes",
+      "repoId": 1177402105,
+      "repoName": "heygen-com/hyperframes",
+      "githubUrl": "https://github.com/heygen-com/hyperframes",
+      "trendshiftUrl": "https://github.com/heygen-com/hyperframes",
+      "language": "TypeScript",
+      "stars": 101884,
+      "postedAt": "2026-12-13T21:26:06.127Z",
+      "collectedOn": "2026-12-14",
+      "imageUrl": "https://opengraph.githubassets.com/1/heygen-com/hyperframes",
+      "content": {
+        "title": "HyperFrames: AI-редактор видео с открытым исходным кодом",
+        "summary": "HyperFrames — это фреймворк с открытым исходным кодом для создания и редактирования видео с помощью HTML, CSS и JavaScript. Он позволяет генерировать MP4-видео из кода, использовать собственные видеоматериалы или переделывать существующие видео.",
+        "benefit": "Предоставляет гибкий инструмент для создания видео с помощью кода, интеграции с AI-агентами и локального рендеринга.",
+        "use_cases": [
+          "Создание видео путем описания желаемого результата",
+          "Редактирование собственных видеоматериалов",
+          "Переделка существующих видео",
+          "Генерация видео с помощью AI-агентов (Claude Code, Codex)",
+          "Рендеринг видео из HTML, CSS и JavaScript"
+        ],
+        "tags": [
+          "ai",
+          "ai-video",
+          "video-editing",
+          "html-to-video",
+          "rendering",
+          "typescript",
+          "open-source",
+          "animation",
+          "motion-graphics"
+        ]
+      },
+      "telegram": {
+        "status": "pending"
+      }
+    },
+    {
       "slug": "mksglu-context-mode",
       "repoId": 1164477708,
       "repoName": "mksglu/context-mode",
@@ -2354,6 +2426,16 @@
       "repoFullName": "mksglu/context-mode",
       "firstSeen": "2026-12-12T22:02:27.872Z",
       "postedAt": "2026-12-12T22:02:27.872Z"
+    },
+    {
+      "repoFullName": "heygen-com/hyperframes",
+      "firstSeen": "2026-12-13T21:26:06.127Z",
+      "postedAt": "2026-12-13T21:26:06.127Z"
+    },
+    {
+      "repoFullName": "rokartur/rscode",
+      "firstSeen": "2026-12-13T21:26:08.012Z",
+      "postedAt": "2026-12-13T21:26:08.012Z"
     }
   ]
 }
