@@ -1,6 +1,83 @@
 {
   "posts": [
     {
+      "slug": "LewisOrton-tailremote",
+      "repoId": 1480643791,
+      "repoName": "LewisOrton/tailremote",
+      "githubUrl": "https://github.com/LewisOrton/tailremote",
+      "trendshiftUrl": "https://github.com/LewisOrton/tailremote",
+      "language": "C",
+      "stars": 5141,
+      "postedAt": "2026-12-15T01:29:56.161Z",
+      "collectedOn": "2026-12-15",
+      "imageUrl": "https://raw.githubusercontent.com/LewisOrton/tailremote/main/docs/assets/logo.png",
+      "content": {
+        "title": "TailRemote: Быстрый удаленный рабочий стол",
+        "summary": "TailRemote — это сверхбыстрый удаленный рабочий стол с минимальным размером хоста (0.5 МБ) и сверхнизкой задержкой. Он работает через Tailscale и локальную сеть, обеспечивая плавную передачу изображения.",
+        "benefit": "Обеспечивает высокопроизводительный удаленный доступ с минимальным потреблением ресурсов и без необходимости установки громоздких клиентов или использования сторонних облачных сервисов.",
+        "use_cases": [
+          "Удаленное управление macOS, Windows или Arch Linux (Hyprland) с любого устройства через браузер.",
+          "Обеспечение быстрой и плавной передачи экрана для демонстраций или поддержки.",
+          "Использование для удаленного доступа к рабочему столу через зашифрованный туннель Tailscale.",
+          "Самостоятельное размещение решения для удаленного доступа без зависимости от облачных провайдеров."
+        ],
+        "tags": [
+          "remote-desktop",
+          "tailscale",
+          "low-latency",
+          "screen-sharing",
+          "self-hosted",
+          "macos",
+          "windows",
+          "linux",
+          "webrtc",
+          "hevc"
+        ]
+      },
+      "telegram": {
+        "status": "pending"
+      }
+    },
+    {
+      "slug": "Dpro-at-Girru",
+      "repoId": 993148803,
+      "repoName": "Dpro-at/Girru",
+      "githubUrl": "https://github.com/Dpro-at/Girru",
+      "trendshiftUrl": "https://github.com/Dpro-at/Girru",
+      "language": "TypeScript",
+      "stars": 2305,
+      "postedAt": "2026-12-15T01:29:54.588Z",
+      "collectedOn": "2026-12-15",
+      "imageUrl": "https://opengraph.githubassets.com/1/Dpro-at/Girru",
+      "content": {
+        "title": "Girru Bot",
+        "summary": "Girru — это кроссплатформенное приложение с открытым исходным кодом, которое объединяет людей, ИИ-агентов и компьютеры в едином рабочем пространстве. Оно позволяет запускать локальные или удаленные большие языковые модели с акцентом на конфиденциальность и не требует сложной настройки.",
+        "benefit": "Позволяет использовать уже имеющиеся подписки на ИИ-сервисы (Claude, ChatGPT, Grok, Gemini) или локальные модели, управляя ими из одного места, а также создавать собственные приложения.",
+        "use_cases": [
+          "Организация работы ИИ-агентов с различными ролями, личностями и памятью.",
+          "Интеграция существующих ИИ-сервисов и локальных моделей в единую команду.",
+          "Создание и запуск собственных приложений, таких как CRM или системы учета.",
+          "Совместная работа над проектами с использованием ИИ-агентов и других пользователей.",
+          "Безопасное хранение данных и памяти локально на своих компьютерах."
+        ],
+        "tags": [
+          "ai-agent",
+          "ai-assistant",
+          "ai-automation",
+          "ai-memory",
+          "cross-platform",
+          "desktop-app",
+          "developer-tools",
+          "encrypted-storage",
+          "open-source",
+          "self-hosted"
+        ]
+      },
+      "telegram": {
+        "status": "pending"
+      }
+    },
+    {
       "slug": "rokartur-rscode",
       "repoId": 1471593203,
       "repoName": "rokartur/rscode",
@@ -2436,6 +2513,16 @@
       "repoFullName": "rokartur/rscode",
       "firstSeen": "2026-12-13T21:26:08.012Z",
       "postedAt": "2026-12-13T21:26:08.012Z"
+    },
+    {
+      "repoFullName": "Dpro-at/Girru",
+      "firstSeen": "2026-12-15T01:29:54.588Z",
+      "postedAt": "2026-12-15T01:29:54.588Z"
+    },
+    {
+      "repoFullName": "LewisOrton/tailremote",
+      "firstSeen": "2026-12-15T01:29:56.161Z",
+      "postedAt": "2026-12-15T01:29:56.161Z"
     }
   ]
 }
