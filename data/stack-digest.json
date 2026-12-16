@@ -1,6 +1,85 @@
 {
   "posts": [
     {
+      "slug": "byteuser1977-ColaMD-themes",
+      "repoId": 1246266982,
+      "repoName": "byteuser1977/ColaMD-themes",
+      "githubUrl": "https://github.com/byteuser1977/ColaMD-themes",
+      "trendshiftUrl": "https://github.com/byteuser1977/ColaMD-themes",
+      "language": "CSS",
+      "stars": 102,
+      "postedAt": "2026-12-16T02:15:47.818Z",
+      "collectedOn": "2026-12-16",
+      "imageUrl": "https://raw.githubusercontent.com/byteuser1977/ColaMD-themes/main/assets/gallery/elegant.png",
+      "content": {
+        "title": "ColaMD Themes",
+        "summary": "Набор из 69 тем Markdown и 15 макетов слайдов для ColaMD/DSH, позволяющий экспортировать Markdown в HTML, A4 PDF, слайды 16:9, DOCX и PPTX.",
+        "benefit": "Позволяет извлекать визуальное форматирование из веб-страниц, документов Word и PDF (с возможностью стилизации слайдов PPT) в файлы CSS тем, а затем экспортировать любой Markdown-документ с их помощью.",
+        "use_cases": [
+          "Экспорт Markdown в HTML",
+          "Экспорт Markdown в A4 PDF",
+          "Экспорт Markdown в слайды 16:9 PDF",
+          "Экспорт Markdown в DOCX",
+          "Экспорт Markdown в PPTX",
+          "Извлечение тем из веб-страниц",
+          "Использование в качестве плагина DSH для генерации и валидации тем"
+        ],
+        "tags": [
+          "css",
+          "markdown",
+          "theme",
+          "pdf",
+          "html",
+          "docx",
+          "pptx",
+          "slides",
+          "colamd",
+          "dsh",
+          "ai-agent"
+        ]
+      },
+      "telegram": {
+        "status": "pending"
+      }
+    },
+    {
+      "slug": "walidboulanouar-freefall",
+      "repoId": 1497050842,
+      "repoName": "walidboulanouar/freefall",
+      "githubUrl": "https://github.com/walidboulanouar/freefall",
+      "trendshiftUrl": "https://github.com/walidboulanouar/freefall",
+      "language": "Python",
+      "stars": 7522,
+      "postedAt": "2026-12-16T02:15:45.664Z",
+      "collectedOn": "2026-12-16",
+      "imageUrl": "https://raw.githubusercontent.com/walidboulanouar/freefall/main/assets/freefall-logo-light.png",
+      "content": {
+        "title": "Freefall: Альтернатива OpenAI Skydive для macOS",
+        "summary": "Freefall — это голосовой агент с доступом к экрану для macOS, который работает с любой языковой моделью. Он позволяет управлять компьютером с помощью голоса, анализируя происходящее на экране и выполняя команды.",
+        "benefit": "Позволяет автоматизировать задачи на macOS, используя голосовые команды и любую предпочитаемую языковую модель, обеспечивая быструю реакцию и интеграцию с рабочим процессом.",
+        "use_cases": [
+          "Управление приложениями macOS с помощью голосовых команд.",
+          "Автоматизация рутинных действий на компьютере.",
+          "Взаимодействие с различными языковыми моделями (OpenAI, Gemini, Claude и др.) через единый интерфейс.",
+          "Получение ответов и выполнение инструкций, основанных на содержимом экрана."
+        ],
+        "tags": [
+          "ai-agent",
+          "macos",
+          "voice-assistant",
+          "llm",
+          "open-source",
+          "openai",
+          "gemini",
+          "claude",
+          "computer-use"
+        ]
+      },
+      "telegram": {
+        "status": "pending"
+      }
+    },
+    {
       "slug": "LewisOrton-tailremote",
       "repoId": 1480643791,
       "repoName": "LewisOrton/tailremote",
@@ -2523,6 +2602,16 @@
       "repoFullName": "LewisOrton/tailremote",
       "firstSeen": "2026-12-15T01:29:56.161Z",
       "postedAt": "2026-12-15T01:29:56.161Z"
+    },
+    {
+      "repoFullName": "walidboulanouar/freefall",
+      "firstSeen": "2026-12-16T02:15:45.664Z",
+      "postedAt": "2026-12-16T02:15:45.664Z"
+    },
+    {
+      "repoFullName": "byteuser1977/ColaMD-themes",
+      "firstSeen": "2026-12-16T02:15:47.818Z",
+      "postedAt": "2026-12-16T02:15:47.818Z"
     }
   ]
 }
