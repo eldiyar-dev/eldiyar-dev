@@ -1,6 +1,85 @@
 {
   "posts": [
     {
+      "slug": "cbingb666-115master",
+      "repoId": 921857502,
+      "repoName": "cbingb666/115master",
+      "githubUrl": "https://github.com/cbingb666/115master",
+      "trendshiftUrl": "https://github.com/cbingb666/115master",
+      "language": "TypeScript",
+      "stars": 1065,
+      "postedAt": "2026-12-17T12:56:25.482Z",
+      "collectedOn": "2026-12-17",
+      "imageUrl": "https://opengraph.githubassets.com/1/cbingb666/115master",
+      "content": {
+        "title": "115Master: Расширение для 115.com",
+        "summary": "115Master — это скрипт для браузера, который значительно расширяет функциональность облачного хранилища 115.com. Он включает встроенный видеоплеер XPlayer с поддержкой онлайн-субтитров и улучшенное управление файлами.",
+        "benefit": "Улучшает взаимодействие с 115.com, добавляя возможности воспроизведения видео, расширенное управление файлами и интеграцию с AI-помощником.",
+        "use_cases": [
+          "Просмотр видео в оригинальном качестве с поиском субтитров.",
+          "Управление файлами в облаке с предпросмотром обложек и пакетными операциями.",
+          "Использование AI-помощника для управления файлами и задачами.",
+          "Быстрый доступ к загрузке магнитных ссылок.",
+          "Расширенное управление файлами через отдельный интерфейс 'Space'."
+        ],
+        "tags": [
+          "115",
+          "115master",
+          "115pan",
+          "file-manager",
+          "video-player",
+          "subtitles",
+          "scriptcat",
+          "tampermonkey",
+          "userscript",
+          "magnet",
+          "ai-assistant"
+        ]
+      },
+      "telegram": {
+        "status": "pending"
+      }
+    },
+    {
+      "slug": "saadkamal-opensky",
+      "repoId": 1496974666,
+      "repoName": "saadkamal/opensky",
+      "githubUrl": "https://github.com/saadkamal/opensky",
+      "trendshiftUrl": "https://github.com/saadkamal/opensky",
+      "language": "JavaScript",
+      "stars": 4162,
+      "postedAt": "2026-12-17T12:56:23.356Z",
+      "collectedOn": "2026-12-17",
+      "imageUrl": "https://raw.githubusercontent.com/saadkamal/opensky/main/docs/banner.png",
+      "content": {
+        "title": "Opensky: AI Desktop Agent",
+        "summary": "Opensky — это бесплатный AI-агент для рабочего стола, доступный для macOS, Windows и Linux. Он позволяет управлять компьютером с помощью голосовых или текстовых команд, открывать приложения, взаимодействовать с элементами интерфейса и вводить текст.",
+        "benefit": "Позволяет управлять компьютером с помощью голоса или текста, предлагая как облачные (ChatGPT, Gemini Live), так и локальные (Ollama, Whisper) варианты обработки.",
+        "use_cases": [
+          "Открытие приложений по голосовой команде",
+          "Наведение курсора на кнопки и их нажатие",
+          "Прокрутка содержимого окон",
+          "Ввод текста в поля ввода",
+          "Управление компьютером без использования клавиатуры и мыши"
+        ],
+        "tags": [
+          "ai-agent",
+          "voice-control",
+          "desktop-automation",
+          "chatgpt",
+          "gemini-live",
+          "ollama",
+          "whisper",
+          "macos",
+          "windows",
+          "linux"
+        ]
+      },
+      "telegram": {
+        "status": "pending"
+      }
+    },
+    {
       "slug": "byteuser1977-ColaMD-themes",
       "repoId": 1246266982,
       "repoName": "byteuser1977/ColaMD-themes",
@@ -2612,6 +2691,16 @@
       "repoFullName": "byteuser1977/ColaMD-themes",
       "firstSeen": "2026-12-16T02:15:47.818Z",
       "postedAt": "2026-12-16T02:15:47.818Z"
+    },
+    {
+      "repoFullName": "saadkamal/opensky",
+      "firstSeen": "2026-12-17T12:56:23.356Z",
+      "postedAt": "2026-12-17T12:56:23.356Z"
+    },
+    {
+      "repoFullName": "cbingb666/115master",
+      "firstSeen": "2026-12-17T12:56:25.482Z",
+      "postedAt": "2026-12-17T12:56:25.482Z"
     }
   ]
 }
