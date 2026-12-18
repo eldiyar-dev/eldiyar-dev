@@ -1,6 +1,88 @@
 {
   "posts": [
     {
+      "slug": "51bodila-101-percent-of-astra-6.3",
+      "repoId": 1501017030,
+      "repoName": "51bodila/101-percent-of-astra-6.3",
+      "githubUrl": "https://github.com/51bodila/101-percent-of-astra-6.3",
+      "trendshiftUrl": "https://github.com/51bodila/101-percent-of-astra-6.3",
+      "language": "PowerShell",
+      "stars": 687,
+      "postedAt": "2026-12-18T12:36:56.886Z",
+      "collectedOn": "2026-12-18",
+      "imageUrl": "https://raw.githubusercontent.com/51bodila/101-percent-of-astra-6.3/main/assets/banner.png",
+      "content": {
+        "title": "101% of Astra 6.3: Расширенные возможности GPT-6.3 Astra",
+        "summary": "Репозиторий предоставляет полный набор из 16 навыков (skills) для GPT-6.3 Astra, настроенных в соответствии с рекомендациями инженеров OpenAI. Установка осуществляется одним скриптом.",
+        "benefit": "Максимальное использование потенциала GPT-6.3 Astra с помощью 16 специализированных навыков и четко определенных правил для агентов.",
+        "use_cases": [
+          "Оптимизация инструкций и промптов для AGENTS.md.",
+          "Создание четких брифов для задач.",
+          "Планирование и выполнение крупных проектов.",
+          "Запуск длительных задач в режиме постоянной работы.",
+          "Автоматизация ночных задач для достижения конкретных метрик.",
+          "Управление стоимостью и эффективностью задач.",
+          "Проверка завершенности задач.",
+          "Предотвращение повторения ошибок.",
+          "Ведение вики проекта.",
+          "Разделение задач между несколькими агентами.",
+          "Создание и исправление пользовательских интерфейсов.",
+          "Анализ и создание анимаций/видео.",
+          "Рефакторинг и миграция кода.",
+          "Проведение код-ревью по заданным правилам.",
+          "Оценка эффективности правил и навыков.",
+          "Поиск уязвимостей безопасности."
+        ],
+        "tags": [
+          "GPT",
+          "AI",
+          "Agent",
+          "Codex",
+          "OpenAI",
+          "PowerShell",
+          "Automation",
+          "Development"
+        ]
+      },
+      "telegram": {
+        "status": "pending"
+      }
+    },
+    {
+      "slug": "zlab-princeton-internal-writing-guide",
+      "repoId": 1202320150,
+      "repoName": "zlab-princeton-internal/writing-guide",
+      "githubUrl": "https://github.com/zlab-princeton-internal/writing-guide",
+      "trendshiftUrl": "https://github.com/zlab-princeton-internal/writing-guide",
+      "language": "",
+      "stars": 2088,
+      "postedAt": "2026-12-18T12:36:53.828Z",
+      "collectedOn": "2026-12-18",
+      "imageUrl": "https://opengraph.githubassets.com/1/zlab-princeton-internal/writing-guide",
+      "content": {
+        "title": "Writing Guide - Zhuang Liu Lab @ Princeton University",
+        "summary": "Руководство по написанию научных статей для исследовательской группы Zhuang Liu Lab в Принстонском университете. Руководство направлено на повышение ясности и эффективности научных публикаций.",
+        "benefit": "Улучшение качества написания научных статей, что способствует более эффективному распространению результатов исследований и повышению их вклада в научное сообщество.",
+        "use_cases": [
+          "Написание введения и абстракта с четким изложением вклада.",
+          "Структурирование параграфов и разделов для лучшей читаемости.",
+          "Правильное оформление цитат и списка литературы.",
+          "Представление экспериментальных результатов как доказательств основных вкладов.",
+          "Избегание чрезмерных заявлений и фокусировка на читателе."
+        ],
+        "tags": [
+          "научное письмо",
+          "публикации",
+          "академическое письмо",
+          "исследования",
+          "Принстонский университет"
+        ]
+      },
+      "telegram": {
+        "status": "pending"
+      }
+    },
+    {
       "slug": "cbingb666-115master",
       "repoId": 921857502,
       "repoName": "cbingb666/115master",
@@ -2701,6 +2783,16 @@
       "repoFullName": "cbingb666/115master",
       "firstSeen": "2026-12-17T12:56:25.482Z",
       "postedAt": "2026-12-17T12:56:25.482Z"
+    },
+    {
+      "repoFullName": "zlab-princeton-internal/writing-guide",
+      "firstSeen": "2026-12-18T12:36:53.828Z",
+      "postedAt": "2026-12-18T12:36:53.828Z"
+    },
+    {
+      "repoFullName": "51bodila/101-percent-of-astra-6.3",
+      "firstSeen": "2026-12-18T12:36:56.886Z",
+      "postedAt": "2026-12-18T12:36:56.886Z"
     }
   ]
 }
