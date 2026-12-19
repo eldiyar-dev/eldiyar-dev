@@ -1,6 +1,81 @@
 {
   "posts": [
     {
+      "slug": "jonathanmuller-NoModem",
+      "repoId": 1500399727,
+      "repoName": "jonathanmuller/NoModem",
+      "githubUrl": "https://github.com/jonathanmuller/NoModem",
+      "trendshiftUrl": "https://github.com/jonathanmuller/NoModem",
+      "language": "C",
+      "stars": 3705,
+      "postedAt": "2026-12-19T11:57:34.228Z",
+      "collectedOn": "2026-12-19",
+      "imageUrl": "https://raw.githubusercontent.com/jonathanmuller/NoModem/main/docs/img/devkitc-1.jpg",
+      "content": {
+        "title": "NoModem: LTE на ESP32-S3 без модема",
+        "summary": "Проект превращает Wi-Fi радиомодуль ESP32-S3 в полноценный 4G LTE телефон с использованием программно-определяемого радио (SDR) и SoftSIM. Устройство получает реальный IP-адрес и поддерживает UDP/TCP сокеты.",
+        "benefit": "Позволяет использовать возможности LTE-соединения на недорогом микроконтроллере ESP32-S3 без необходимости в отдельном модеме или SIM-карте.",
+        "use_cases": [
+          "Сканирование сотовых сетей для получения информации о диапазоне, идентификаторе ячейки, ширине полосы и операторе.",
+          "Подключение к сети LTE с использованием SoftSIM для получения реального IP-адреса.",
+          "Обмен данными через UDP и TCP сокеты, как при обычном Wi-Fi соединении.",
+          "Тестирование и разработка LTE-приложений на базе ESP32-S3."
+        ],
+        "tags": [
+          "ESP32-S3",
+          "LTE",
+          "SoftSIM",
+          "SDR",
+          "IoT",
+          "C",
+          "Embedded",
+          "Cellular"
+        ]
+      },
+      "telegram": {
+        "status": "pending"
+      }
+    },
+    {
+      "slug": "anthropics-rattle",
+      "repoId": 1500835946,
+      "repoName": "anthropics/rattle",
+      "githubUrl": "https://github.com/anthropics/rattle",
+      "trendshiftUrl": "https://github.com/anthropics/rattle",
+      "language": "Rust",
+      "stars": 15550,
+      "postedAt": "2026-12-19T11:57:32.177Z",
+      "collectedOn": "2026-12-19",
+      "imageUrl": "https://opengraph.githubassets.com/1/anthropics/rattle",
+      "content": {
+        "title": "Rattle: Rust-подобный язык с зависимыми типами для верификации программ",
+        "summary": "Rattle — это Rust-подобный язык программирования с зависимыми типами, нацеленный на обеспечение сквозной верификации программ, включая безопасность памяти и функциональную корректность. Он разработан для быстрой компиляции и генерации производительных бинарных файлов, сравнимых с Rust.",
+        "benefit": "Позволяет создавать высокопроизводительные программы с сильными гарантиями корректности и относительно небольшим доверенным кодом, масштабируясь до больших кодовых баз и с помощью ИИ-моделей для помощи в доказательствах.",
+        "use_cases": [
+          "Разработка низкоуровневых системных программ (ОС, драйверы)",
+          "Создание языковых сред выполнения",
+          "Разработка распределенных систем",
+          "Верификация компиляторов",
+          "Создание верифицированных библиотек (например, zlib)",
+          "Разработка верифицированных трассировщиков лучей",
+          "Формальная верификация математических доказательств (через AnTT)"
+        ],
+        "tags": [
+          "Rust",
+          "зависимые типы",
+          "формальная верификация",
+          "системное программирование",
+          "безопасность памяти",
+          "высокая производительность",
+          "компиляторы",
+          "доказательства"
+        ]
+      },
+      "telegram": {
+        "status": "pending"
+      }
+    },
+    {
       "slug": "51bodila-101-percent-of-astra-6.3",
       "repoId": 1501017030,
       "repoName": "51bodila/101-percent-of-astra-6.3",
@@ -2793,6 +2868,16 @@
       "repoFullName": "51bodila/101-percent-of-astra-6.3",
       "firstSeen": "2026-12-18T12:36:56.886Z",
       "postedAt": "2026-12-18T12:36:56.886Z"
+    },
+    {
+      "repoFullName": "anthropics/rattle",
+      "firstSeen": "2026-12-19T11:57:32.177Z",
+      "postedAt": "2026-12-19T11:57:32.177Z"
+    },
+    {
+      "repoFullName": "jonathanmuller/NoModem",
+      "firstSeen": "2026-12-19T11:57:34.228Z",
+      "postedAt": "2026-12-19T11:57:34.228Z"
     }
   ]
 }
