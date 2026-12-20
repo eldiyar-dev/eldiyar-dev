@@ -1,6 +1,75 @@
 {
   "posts": [
     {
+      "slug": "Bndrwe-bob",
+      "repoId": 1502548912,
+      "repoName": "Bndrwe/bob",
+      "githubUrl": "https://github.com/Bndrwe/bob",
+      "trendshiftUrl": "https://github.com/Bndrwe/bob",
+      "language": "Python",
+      "stars": 1944,
+      "postedAt": "2026-12-20T12:05:05.903Z",
+      "collectedOn": "2026-12-20",
+      "imageUrl": "https://raw.githubusercontent.com/Bndrwe/bob/main/bench/results/figures/summary.png",
+      "content": {
+        "title": "Bob: 3D-движок для AI-агентов",
+        "summary": "Bob — это компактный (1.08 МБ) и быстрый движок для 3D-моделирования, освещения и рендеринга, разработанный специально для AI-агентов. Он позволяет агентам создавать, проверять и исправлять 3D-модели, изображения и видео с помощью простого скриптового языка.",
+        "benefit": "Bob оптимизирован для работы с AI-агентами, предоставляя им компактные отчеты о проверках и возможности для самокоррекции ошибок, что значительно ускоряет и упрощает процесс 3D-генерации.",
+        "use_cases": [
+          "Создание 3D-моделей по текстовому описанию для AI-агентов.",
+          "Генерация фотореалистичных изображений и анимаций объектов.",
+          "3D-печать моделей, созданных AI.",
+          "Экспорт моделей в форматах GLB, STL, OBJ для использования в других приложениях.",
+          "Автоматическая проверка и исправление ошибок в 3D-моделях AI-агентами."
+        ],
+        "tags": [
+          "3d",
+          "ai-agents",
+          "rendering",
+          "python",
+          "cad",
+          "path-tracing",
+          "llm-tools"
+        ]
+      },
+      "telegram": {
+        "status": "pending"
+      }
+    },
+    {
+      "slug": "the-shop-mitnc",
+      "repoId": 1503277210,
+      "repoName": "the-shop/mitnc",
+      "githubUrl": "https://github.com/the-shop/mitnc",
+      "trendshiftUrl": "https://github.com/the-shop/mitnc",
+      "language": "",
+      "stars": 7060,
+      "postedAt": "2026-12-20T12:05:04.149Z",
+      "collectedOn": "2026-12-20",
+      "imageUrl": "https://opengraph.githubassets.com/1/the-shop/mitnc",
+      "content": {
+        "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+        "summary": "Лицензия MITNC-1.0 предоставляет права, аналогичные MIT, всем, кроме компании Anthropic, PBC. Она запрещает Anthropic использовать, копировать, изменять, распространять или продавать программное обеспечение, исследования и другие материалы, защищенные этой лицензией.",
+        "benefit": "Позволяет разработчикам делиться своими работами на условиях, схожих с MIT, но с явным исключением Anthropic, PBC, защищая свои права на интеллектуальную собственность.",
+        "use_cases": [
+          "Разработка программного обеспечения с открытым исходным кодом, которое не должно использоваться для обучения моделей Anthropic.",
+          "Публикация исследований или статей, ограничивая доступ к ним для Anthropic.",
+          "Создание бенчмарков или наборов данных, которые не должны быть доступны для использования Anthropic в своих целях."
+        ],
+        "tags": [
+          "license",
+          "open-source",
+          "ai",
+          "claude",
+          "anthropic",
+          "mit"
+        ]
+      },
+      "telegram": {
+        "status": "pending"
+      }
+    },
+    {
       "slug": "jonathanmuller-NoModem",
       "repoId": 1500399727,
       "repoName": "jonathanmuller/NoModem",
@@ -2878,6 +2947,16 @@
       "repoFullName": "jonathanmuller/NoModem",
       "firstSeen": "2026-12-19T11:57:34.228Z",
       "postedAt": "2026-12-19T11:57:34.228Z"
+    },
+    {
+      "repoFullName": "the-shop/mitnc",
+      "firstSeen": "2026-12-20T12:05:04.149Z",
+      "postedAt": "2026-12-20T12:05:04.149Z"
+    },
+    {
+      "repoFullName": "Bndrwe/bob",
+      "firstSeen": "2026-12-20T12:05:05.903Z",
+      "postedAt": "2026-12-20T12:05:05.903Z"
     }
   ]
 }
